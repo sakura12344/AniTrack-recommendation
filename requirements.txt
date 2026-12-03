@@ -1,0 +1,3 @@
+lightfm==1.17
+mysql-connector-python
+pandas
